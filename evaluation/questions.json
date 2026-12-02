@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Explain Kirchhoff's current law (KCL) in parallel resistive circuits.",
+    "expected_title": "DC Electrical Circuit Analysis",
+    "expected_page": 115
+  },
+  {
+    "question": "Explain the transient response and time constant of an RC circuit.",
+    "expected_title": "DC Electrical Circuit Analysis",
+    "expected_page": 276
+  },
+  {
+    "question": "How does nodal analysis use Ohm's law to express branch currents?",
+    "expected_title": "DC Electrical Circuit Analysis",
+    "expected_page": 216
+  },
+  {
+    "question": "Describe the forward-bias condition of a PN junction.",
+    "expected_title": "Semiconductor Devices: Theory and Application. 2E",
+    "expected_page": 30
+  },
+  {
+    "question": "Explain the Shockley diode equation.",
+    "expected_title": "Semiconductor Devices: Theory and Application. 2E",
+    "expected_page": 33
+  },
+  {
+    "question": "Explain voltage divider bias for a BJT.",
+    "expected_title": "Semiconductor Devices: Theory and Application. 2E",
+    "expected_page": 123
+  },
+  {
+    "question": "Describe half-wave rectification.",
+    "expected_title": "Semiconductor Devices: Theory and Application. 2E",
+    "expected_page": 63
+  },
+  {
+    "question": "State Ohm's law and give its units.",
+    "expected_title": "Electronics Reference Pack",
+    "expected_page": 1
+  },
+  {
+    "question": "How is the output voltage of an unloaded voltage divider calculated?",
+    "expected_title": "Electronics Reference Pack",
+    "expected_page": 2
+  },
+  {
+    "question": "What ideal assumptions are used for an op-amp with negative feedback?",
+    "expected_title": "Electronics Reference Pack",
+    "expected_page": 6
+  }
+]
